@@ -1,0 +1,8 @@
+[package]
+name = "traffic-sim-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+osmpbfreader = "0.19.1"
+raylib = "5.5.1"
